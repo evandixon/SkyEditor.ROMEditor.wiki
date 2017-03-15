@@ -30,9 +30,8 @@ To create a ROM Hack Project:
 # Choose "DS Mod Solution" as the Type.  (This displays as "SkyEditor.ROMEditor.DSModSolution" until #51 is resolved.)
 # Choose a directory to store the solution.  A directory with the same name as the solution will be made inside this.
 # Click OK
-# Ignore the "Loading" at the bottom.  Side-effect of #46.
 # Once the solution has been created, you'll see two projects in Solution Explorer: BaseRom and ModPack.  Right-click BaseRom and choose "Add Existing File".  Supported formats are *.nds, *.3ds, *.cxi, and *.cia.  **These files must have been decrypted using Decrypt9** or a similar tool.  Instructions can be found [here](https://gbatemp.net/threads/tutorial-how-to-decrypt-extract-rebuild-3ds-cia-cxi-files.383055/); just follow the "Decrypting" section, and you can ignore the "HackingToolkit" stuff since Sky Editor takes care of that.
-# Wait for the file to finish copying, and for ndstool or ctrtool to finish extracting the contents.  Until #46 is resolved, it may be hard to tell when this is complete.  Watch the Build Progress tool window and wait for it to show that the BaseRom is complete.
+# Wait for the file to finish copying, and for ndstool or ctrtool to finish extracting the contents.
 # Just to be safe, use File -> Save Solution.  This will prevent you from having to repeat everything up until this point if there's a problem.
 # Right click the Solution node (called "[Directory] ") in Solution Explorer, and select Create Project.
 # Choose a mod type (detailed below), and wait for things to finish loading.
