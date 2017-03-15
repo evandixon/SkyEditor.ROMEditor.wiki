@@ -27,7 +27,7 @@ To create a ROM Hack Project:
 
 # Use File -> New Solution
 # Call it something directory safe (no question marks, exclamation points, etc.  Spaces are fine)
-# Choose "DS Mod Solution" as the Type.  (This displays as "SkyEditor.ROMEditor.DSModSolution" until #51 is resolved.)
+# Choose "DS Mod Solution" as the Type.
 # Choose a directory to store the solution.  A directory with the same name as the solution will be made inside this.
 # Click OK
 # Once the solution has been created, you'll see two projects in Solution Explorer: BaseRom and ModPack.  Right-click BaseRom and choose "Add Existing File".  Supported formats are *.nds, *.3ds, *.cxi, and *.cia.  **These files must have been decrypted using Decrypt9** or a similar tool.  Instructions can be found [here](https://gbatemp.net/threads/tutorial-how-to-decrypt-extract-rebuild-3ds-cia-cxi-files.383055/); just follow the "Decrypting" section, and you can ignore the "HackingToolkit" stuff since Sky Editor takes care of that.
@@ -54,8 +54,13 @@ There are a few mod types that come with this version of Sky Editor:
 ** Adding an item to a language file will create a new item in each language with a unique ID that's unique across all IDs in the same project.  The first time you click "Add", Sky Editor will load all the used IDs into memory, which may take a minute.  After the first ID has been added, all further additions made during the life of the application should occur in less than a second.
 ** Only the lua scripts that have been changed will be recompiled.  There is currently a bug where if you change a script, compile, then change it back to what it was originally, it will not recompile, and the script will stay edited.  To avoid this, try inserting white space, or a comment.
 ** Works in Pokemon Super Mystery Dungeon and Pokemon Mystery Dungeon: Gates to Infinity.
-* PSMD Starter Mod (called "SkyEditor.ROMEditor.MysteryDungeon.PSMD.Projects.PsmdStarterMod" until #51 is resolved)
+* Starter Mod (PSMD)
 ** Patches the scripts for Pokémon Super Mystery Dungeon to allow the starters of your choosing to be available for the player and partner.
+* Starter Mod (Explorers)
+** Allows changing the starter Pokemon for both you and your partner.  Also updates the language files for the personality test, specifically the "So a ___ type like you... will be a ___" lines.
+** Works in Pokemon Mystery Dungeon: Explorers of Sky.
+* Starter Mod (Rescue Team) (Displays as "SkyEditor.ROMEditor.MysteryDungeon.Rescue.Projects.BlueStarterModProject" for now)
+** Basic patch for Blue Rescue Team (US) that allows modifying the player and partner starters.
 * Portrait Mod
 ** Extracts the portraits in Kaomado.kao for easy editing with external programs.  It also fills in missing portraits with the default one (so if you play as a non-supported starter Pokemon, the default portait will appear all the time, instead of only sometimes.
 ** Works in Pokemon Mystery Dungeon: Explorers of Sky.
@@ -65,9 +70,6 @@ There are a few mod types that come with this version of Sky Editor:
 *** No more than 16 colors in each 8x8 tile.
 *** Having many different colors in adjacent 8x8 tiles may cause the palette to run out of room faster.
 *** If the image is built ''just'' right, there is a maximum of 256 colors.
-** Works in Pokemon Mystery Dungeon: Explorers of Sky.
-* Starter Mod
-** Allows changing the starter Pokemon for both you and your partner.  Also updates the language files for the personality test, specifically the "So a ___ type like you... will be a ___" lines.
 ** Works in Pokemon Mystery Dungeon: Explorers of Sky.
 
 There may be others, but the ones above are currently the only ''supported'' ones.
