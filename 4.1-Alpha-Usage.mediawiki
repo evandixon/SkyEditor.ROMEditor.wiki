@@ -1,7 +1,7 @@
 Version 4.1.0 is still in active development, but when used properly it still gets the job done.  The below usage for creating and using projects is functional enough for demonstration.  Doing anything not described below may cause crashes, glitches, or unexpected behavior.  Please report any issues you encounter [here](https://github.com/evandixon/SkyEditor.ROMEditor/issues) so fixing them can be prioritized.
 
 == Requirements ==
-* The .Net Framework 4.6
+* The .Net Framework 4.6.2
 * Java, if you want to use the Script and Language mod for PSMD and PMD: GTI (see below).
 
 == Usage ==
